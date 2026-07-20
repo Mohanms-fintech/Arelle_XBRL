@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<link:linkbase
+ xmlns:link="http://www.xbrl.org/2003/linkbase"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+
+<link:calculationLink
+ xlink:type="extended"
+ xlink:role="http://example.com/role/BalanceSheet">
+
+    <link:loc
+        xlink:type="locator"
+        xlink:href="/home/mohan-murali-swamy/Downloads/IFRSAT-2025/full_ifrs_entry_point_2025-03-27.xsd#ifrs-full_Assets"
+        xlink:label="Assets"/>
+
+    <link:loc
+        xlink:type="locator"
+        xlink:href="bank-extension.xsd#bank_GreenLoansOutstanding"
+        xlink:label="GreenLoans"/>
+
+    <link:calculationArc
+        xlink:type="arc"
+        xlink:from="Assets"
+        xlink:to="GreenLoans"
+        weight="1"
+        order="1"
+        arcrole="http://www.xbrl.org/2003/arcrole/summation-item"/>
+
+</link:calculationLink>
+
+</link:linkbase>

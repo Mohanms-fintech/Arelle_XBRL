@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xsd:schema
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+    xmlns:xbrli="http://www.xbrl.org/2003/instance"
+    xmlns:link="http://www.xbrl.org/2003/linkbase"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    xmlns:bank="http://example.com/bank"
+    xmlns:ifrs-full="https://xbrl.ifrs.org/taxonomy/2025-03-27/ifrs-full"
+    targetNamespace="http://example.com/bank"
+    elementFormDefault="qualified">
+
+    <!-- Import IFRS -->
+    <xsd:import
+        namespace="https://xbrl.ifrs.org/taxonomy/2025-03-27/ifrs-full"
+        schemaLocation="/home/mohan-murali-swamy/Downloads/IFRSAT-2025/full_ifrs_entry_point_2025-03-27.xsd"/>
+
+    <!-- Import XBRL Instance -->
+    <xsd:import
+        namespace="http://www.xbrl.org/2003/instance"
+        schemaLocation="http://www.xbrl.org/2003/xbrl-instance-2003-12-31.xsd"/>
+
+    <!-- New Bank Concept -->
+
+    <xsd:element
+        id="bank_GreenLoansOutstanding"
+        name="GreenLoansOutstanding"
+        substitutionGroup="xbrli:item"
+        type="xbrli:monetaryItemType"
+        nillable="true"
+        abstract="false"
+        xbrli:balance="debit"
+        xbrli:periodType="instant"/>
+
+</xsd:schema>

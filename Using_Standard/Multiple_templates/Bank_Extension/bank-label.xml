@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<link:linkbase
+    xmlns:link="http://www.xbrl.org/2003/linkbase"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    xmlns:bank="http://example.com/bank">
+
+    <link:labelLink
+        xlink:type="extended"
+        xlink:role="http://www.xbrl.org/2003/role/link">
+
+        <link:loc
+            xlink:type="locator"
+            xlink:href="bank-extension.xsd#bank_GreenLoansOutstanding"
+            xlink:label="loc1"/>
+
+        <link:label
+            xlink:type="resource"
+            xlink:label="lab1"
+            xlink:role="http://www.xbrl.org/2003/role/label"
+            xml:lang="en">
+            Green Loans Outstanding
+        </link:label>
+
+        <link:labelArc
+            xlink:type="arc"
+            xlink:from="loc1"
+            xlink:to="lab1"
+            arcrole="http://www.xbrl.org/2003/arcrole/concept-label"/>
+
+    </link:labelLink>
+
+</link:linkbase>

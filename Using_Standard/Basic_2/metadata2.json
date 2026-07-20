@@ -1,0 +1,42 @@
+{
+  "documentInfo": {
+    "documentType": "https://xbrl.org/2021/xbrl-csv",
+    "namespaces": {
+      "ifrs-full": "https://xbrl.ifrs.org/taxonomy/2025-03-27/ifrs-full",
+      "iso4217": "http://www.xbrl.org/2003/iso4217",
+      "scheme": "http://example.com/entity"
+    },
+    "taxonomy": [
+  "file:///home/mohan-murali-swamy/Downloads/IFRSAT-2025/full_ifrs_entry_point_2025-03-27.xsd"
+]
+  },
+  "tableTemplates": {
+    "template": {
+      "dimensions": {
+        "entity": "scheme:Company1",
+        "period": "2025-01-01T00:00:00/2025-12-31T00:00:00",
+        "unit": "iso4217:INR"
+      },
+      "columns": {
+        "Company":{},
+        "Year":{},
+        "Currency":{},
+        "Revenue": {
+          "dimensions": {
+            "concept": "ifrs-full:Revenue",
+            "entity": "scheme:ABCBank",
+            "period": "$Year",
+            "unit": "iso4217:INR"
+
+          }
+        }
+      }
+    }
+  },
+  "tables": {
+    "table1": {
+      "url": "data2.csv",
+      "template": "template"
+    }
+  }
+}

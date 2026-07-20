@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--extracted from OIM /home/mohan-murali-swamy/Downloads/Arelle_XBRL/Using_Standard/metadata.json-->
+<xbrl
+  xmlns="http://www.xbrl.org/2003/instance"
+  xmlns:ifrs-full="https://xbrl.ifrs.org/taxonomy/2025-03-27/ifrs-full"
+  xmlns:iso4217="http://www.xbrl.org/2003/iso4217"
+  xmlns:link="http://www.xbrl.org/2003/linkbase"
+  xmlns:scheme="http://example.com/entity"
+  xmlns:xlink="http://www.w3.org/1999/xlink">
+    <link:schemaRef
+      xlink:href="../../IFRSAT-2025/full_ifrs_entry_point_2025-03-27.xsd"
+      xlink:type="simple"/>
+    <context id="c-01">
+        <entity>
+            <identifier scheme="http://example.com/entity">Company1</identifier>
+        </entity>
+        <period>
+            <startDate>2025-01-01</startDate>
+            <endDate>2025-12-30</endDate>
+        </period>
+    </context>
+    <unit id="u-01">
+        <measure>iso4217:INR</measure>
+    </unit>
+    <ifrs-full:Revenue
+      contextRef="c-01"
+      decimals="INF"
+      id="table1.r_1.Revenue"
+      unitRef="u-01">25000000</ifrs-full:Revenue>
+    <ifrs-full:Revenue
+      contextRef="c-01"
+      decimals="INF"
+      id="table1.r_2.Revenue"
+      unitRef="u-01">50000000</ifrs-full:Revenue>
+    <ifrs-full:Revenue
+      contextRef="c-01"
+      decimals="INF"
+      id="table1.r_3.Revenue"
+      unitRef="u-01">80000000</ifrs-full:Revenue>
+    <ifrs-full:Revenue
+      contextRef="c-01"
+      decimals="INF"
+      id="table1.r_4.Revenue"
+      unitRef="u-01">63000000</ifrs-full:Revenue>
+    <ifrs-full:Revenue
+      contextRef="c-01"
+      decimals="INF"
+      id="table1.r_5.Revenue"
+      unitRef="u-01">78768687</ifrs-full:Revenue>
+    <ifrs-full:Revenue
+      contextRef="c-01"
+      decimals="INF"
+      id="table1.r_6.Revenue"
+      unitRef="u-01">87688659</ifrs-full:Revenue>
+</xbrl>

@@ -1,0 +1,5 @@
+﻿Label,contextRef,unitRef,Dec,Prec,Lang,Value
+fin:Revenue,c-01,u-01,INF,,,"25,000,000"
+fin:Revenue,c-02,u-01,INF,,,"50,000,000"
+fin:Revenue,c-03,u-01,INF,,,"80,000,000"
+fin:Revenue,c-04,u-01,INF,,,"63,000,000"

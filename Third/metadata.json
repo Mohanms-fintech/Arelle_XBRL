@@ -1,0 +1,41 @@
+{
+  "documentInfo": {
+    "documentType": "https://xbrl.org/2021/xbrl-csv",
+    "namespaces": {
+      "fin": "http://example.com/financial",
+      "scheme": "http://example.com/entity",
+      "iso4217": "http://www.xbrl.org/2003/iso4217"
+    },
+    "taxonomy": [
+      "financial.xsd"
+    ]
+  },
+
+  "tableTemplates": {
+    "template": {
+      "columns": {
+        "Company": {},
+
+        "Year": {},
+
+        "Currency": {},
+
+        "Revenue": {
+          "dimensions": {
+            "concept": "fin:Revenue",
+            "entity": "scheme:ABCBank",
+            "period": "$Year",
+            "unit": "iso4217:INR"
+          }
+        }
+      }
+    }
+  },
+
+  "tables": {
+    "table1": {
+      "url": "data.csv",
+      "template": "template"
+    }
+  }
+}

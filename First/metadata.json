@@ -1,0 +1,35 @@
+{
+  "documentInfo": {
+    "documentType": "https://xbrl.org/2021/xbrl-csv",
+    "namespaces": {
+      "fin": "http://example.com/financial",
+      "iso4217": "http://www.xbrl.org/2003/iso4217",
+      "scheme": "http://example.com/entity"
+    },
+    "taxonomy": [
+      "financial.xsd"
+    ]
+  },
+  "tableTemplates": {
+    "template": {
+      "dimensions": {
+        "entity": "scheme:Company1",
+        "period": "2025-01-01T00:00:00/2025-12-31T00:00:00",
+        "unit": "iso4217:INR"
+      },
+      "columns": {
+        "Revenue": {
+          "dimensions": {
+            "concept": "fin:Revenue"
+          }
+        }
+      }
+    }
+  },
+  "tables": {
+    "table1": {
+      "url": "data.csv",
+      "template": "template"
+    }
+  }
+}

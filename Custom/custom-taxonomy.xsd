@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xsd:schema
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+    xmlns:xbrli="http://www.xbrl.org/2003/instance"
+    xmlns:link="http://www.xbrl.org/2003/linkbase"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    xmlns:tax="http://example.com/taxonomy"
+
+    targetNamespace="http://example.com/taxonomy"
+    elementFormDefault="qualified">
+
+    <!-- XBRL Instance -->
+
+    <xsd:import
+        namespace="http://www.xbrl.org/2003/instance"
+        schemaLocation="http://www.xbrl.org/2003/xbrl-instance-2003-12-31.xsd"/>
+
+    <!-- Linkbase -->
+<!-- 
+    <xsd:annotation>
+
+        <xsd:appinfo>
+
+            <link:linkbaseRef
+                xlink:type="simple"
+                xlink:href="calculation.xml"
+                xlink:role="http://www.xbrl.org/2003/role/calculationLinkbaseRef"
+                xlink:arcrole="http://www.w3.org/1999/xlink/properties/linkbase"/>
+
+        </xsd:appinfo>
+
+    </xsd:annotation> -->
+
+    <!-- Revenue -->
+
+    <xsd:element
+        id="tax_Revenue"
+        name="Revenue"
+        substitutionGroup="xbrli:item"
+        type="xbrli:monetaryItemType"
+        xbrli:periodType="duration"/>
+
+    <!-- Expenses -->
+
+    <xsd:element
+        id="tax_Expenses"
+        name="Expenses"
+        substitutionGroup="xbrli:item"
+        type="xbrli:monetaryItemType"
+        xbrli:periodType="duration"/>
+
+    <!-- Profit -->
+
+    <xsd:element
+        id="tax_ProfitLoss"
+        name="ProfitLoss"
+        substitutionGroup="xbrli:item"
+        type="xbrli:monetaryItemType"
+        xbrli:periodType="duration"/>
+
+</xsd:schema>

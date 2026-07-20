@@ -1,0 +1,60 @@
+{
+  "documentInfo": {
+    "documentType": "https://xbrl.org/2021/xbrl-csv",
+    "namespaces": {
+      "tax": "http://example.com/taxonomy",
+      "iso4217": "http://www.xbrl.org/2003/iso4217",
+      "scheme": "http://example.com/entity"
+    },
+    "taxonomy": [
+      "custom-taxonomy.xsd"
+    ]
+  },
+
+  "tableTemplates": {
+    "financial": {
+
+      "dimensions": {
+        "entity": "scheme:Company1"
+      },
+
+      "columns": {
+
+        "Year": {
+          "dimensions": {
+            "period": "2025-01-01T00:00:00/2025-12-31T00:00:00"
+          }
+        },
+
+        "Revenue": {
+          "dimensions": {
+            "concept": "tax:Revenue",
+            "unit": "iso4217:INR"
+          }
+        },
+
+        "Expenses": {
+          "dimensions": {
+            "concept": "tax:Expenses",
+            "unit": "iso4217:INR"
+          }
+        },
+
+        "ProfitLoss": {
+          "dimensions": {
+            "concept": "tax:ProfitLoss",
+            "unit": "iso4217:INR"
+          }
+        }
+
+      }
+    }
+  },
+
+  "tables": {
+    "financial": {
+      "url": "data.csv",
+      "template": "financial"
+    }
+  }
+}

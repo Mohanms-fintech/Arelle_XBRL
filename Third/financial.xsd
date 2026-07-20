@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    xmlns:xbrli="http://www.xbrl.org/2003/instance"
+    xmlns:xbrldt="http://xbrl.org/2005/xbrldt"
+    xmlns:link="http://www.xbrl.org/2003/linkbase"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    xmlns:fin="http://example.com/financial"
+    xmlns:xbrliExt="http://www.xbrl.org/2003/instance"
+    targetNamespace="http://example.com/financial"
+    elementFormDefault="qualified">
+
+    <!-- Import the XBRL Instance Schema -->
+    <xs:import
+        namespace="http://www.xbrl.org/2003/instance"
+        schemaLocation="http://www.xbrl.org/2003/xbrl-instance-2003-12-31.xsd"/>
+
+    <!-- Revenue Concept -->
+    <xs:element
+        name="Revenue"
+        id="Revenue"
+        substitutionGroup="xbrli:item"
+        type="xbrli:monetaryItemType"/>
+
+</xs:schema>

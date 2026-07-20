@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--extracted from OIM /home/mohan-murali-swamy/Downloads/Arelle_XBRL/Custom/metadata.json-->
+<xbrl
+  xmlns="http://www.xbrl.org/2003/instance"
+  xmlns:iso4217="http://www.xbrl.org/2003/iso4217"
+  xmlns:link="http://www.xbrl.org/2003/linkbase"
+  xmlns:scheme="http://example.com/entity"
+  xmlns:tax="http://example.com/taxonomy"
+  xmlns:xlink="http://www.w3.org/1999/xlink">
+    <link:schemaRef xlink:href="custom-taxonomy.xsd" xlink:type="simple"/>
+    <context id="c-01">
+        <entity>
+            <identifier scheme="http://example.com/entity">Company1</identifier>
+        </entity>
+        <period>
+            <forever/>
+        </period>
+    </context>
+    <unit id="u-01">
+        <measure>iso4217:INR</measure>
+    </unit>
+    <tax:Revenue
+      contextRef="c-01"
+      decimals="INF"
+      id="financial.r_1.Revenue"
+      unitRef="u-01">1000000</tax:Revenue>
+    <tax:Expenses
+      contextRef="c-01"
+      decimals="INF"
+      id="financial.r_1.Expenses"
+      unitRef="u-01">700000</tax:Expenses>
+    <tax:ProfitLoss
+      contextRef="c-01"
+      decimals="INF"
+      id="financial.r_1.ProfitLoss"
+      unitRef="u-01">200000</tax:ProfitLoss>
+    <tax:Revenue
+      contextRef="c-01"
+      decimals="INF"
+      id="financial.r_2.Revenue"
+      unitRef="u-01">1200000</tax:Revenue>
+    <tax:Expenses
+      contextRef="c-01"
+      decimals="INF"
+      id="financial.r_2.Expenses"
+      unitRef="u-01">800000</tax:Expenses>
+    <tax:ProfitLoss
+      contextRef="c-01"
+      decimals="INF"
+      id="financial.r_2.ProfitLoss"
+      unitRef="u-01">400000</tax:ProfitLoss>
+</xbrl>

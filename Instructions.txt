@@ -1,0 +1,19 @@
+Command used to convert CSV to xbrl
+
+arelleCmdLine     --file metadata.json     --validate     --saveOIMinstance output.xbrl
+
+To Validate the xbrl
+
+arelleCmdLine \
+    --file output.xbrl \
+    --validate
+
+To Extract facts (data) from xbrl
+
+arelleCmdLine \
+    --file output.xbrl \
+    --facts facts.csv
+
+To find any concept in the standard taxonomy Go to full_ifrs folder and run this Command
+
+ grep -R 'name="Assets"' . Here name="Revenue" or name="Liabilities" etc

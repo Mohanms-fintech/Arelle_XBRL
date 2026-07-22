@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema
+
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+
+    xmlns:xbrli="http://www.xbrl.org/2003/instance"
+
+    xmlns:link="http://www.xbrl.org/2003/linkbase"
+
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+
+    xmlns="http://example.com/bank"
+
+    targetNamespace="http://example.com/bank"
+
+    elementFormDefault="qualified">
+
+
+    <!-- ================================= -->
+    <!-- Import XBRL Instance Schema -->
+    <!-- ================================= -->
+
+    <xs:import
+        namespace="http://www.xbrl.org/2003/instance"
+        schemaLocation="http://www.xbrl.org/2003/xbrl-instance-2003-12-31.xsd"/>
+
+
+
+    <!-- ================================= -->
+    <!-- Abstract Presentation Concepts -->
+    <!-- ================================= -->
+
+
+    <xs:element
+
+        name="StatementOfFinancialPosition"
+
+        id="StatementOfFinancialPosition"
+
+        substitutionGroup="xbrli:item"
+
+        type="xbrli:stringItemType"
+
+        xbrli:periodType="duration"
+
+        abstract="true"/>
+
+
+
+    <xs:element
+
+        name="StatementOfProfitOrLoss"
+
+        id="StatementOfProfitOrLoss"
+
+        substitutionGroup="xbrli:item"
+
+        type="xbrli:stringItemType"
+
+        xbrli:periodType="duration"
+
+        abstract="true"/>
+
+
+
+    <!-- ================================= -->
+    <!-- Balance Sheet Concepts -->
+    <!-- ================================= -->
+
+
+    <xs:element
+
+        name="Cash"
+
+        id="Cash"
+
+        substitutionGroup="xbrli:item"
+
+        type="xbrli:monetaryItemType"
+
+        xbrli:periodType="instant"
+
+        xbrli:balance="debit"
+
+        nillable="true"/>
+
+
+
+    <xs:element
+
+        name="Loans"
+
+        id="Loans"
+
+        substitutionGroup="xbrli:item"
+
+        type="xbrli:monetaryItemType"
+
+        xbrli:periodType="instant"
+
+        xbrli:balance="debit"
+
+        nillable="true"/>
+
+
+
+    <xs:element
+
+        name="Assets"
+
+        id="Assets"
+
+        substitutionGroup="xbrli:item"
+
+        type="xbrli:monetaryItemType"
+
+        xbrli:periodType="instant"
+
+        xbrli:balance="debit"
+
+        nillable="true"/>
+
+
+
+    <!-- ================================= -->
+    <!-- Income Statement Concepts -->
+    <!-- ================================= -->
+
+
+    <xs:element
+
+        name="Revenue"
+
+        id="Revenue"
+
+        substitutionGroup="xbrli:item"
+
+        type="xbrli:monetaryItemType"
+
+        xbrli:periodType="duration"
+
+        xbrli:balance="credit"
+
+        nillable="true"/>
+
+
+
+    <xs:element
+
+        name="Expenses"
+
+        id="Expenses"
+
+        substitutionGroup="xbrli:item"
+
+        type="xbrli:monetaryItemType"
+
+        xbrli:periodType="duration"
+
+        xbrli:balance="debit"
+
+        nillable="true"/>
+
+
+
+    <xs:element
+
+        name="Profit"
+
+        id="Profit"
+
+        substitutionGroup="xbrli:item"
+
+        type="xbrli:monetaryItemType"
+
+        xbrli:periodType="duration"
+
+        xbrli:balance="credit"
+
+        nillable="true"/>
+
+
+
+    <!-- ================================= -->
+    <!-- Custom Roles -->
+    <!-- ================================= -->
+
+
+    <xs:annotation>
+
+        <xs:appinfo>
+
+
+            <!-- Presentation Role -->
+
+            <link:roleType
+
+                id="StatementPresentationRole"
+
+                roleURI="http://example.com/bank/role/StatementPresentation">
+
+
+                <link:definition>
+                    Statement Presentation
+                </link:definition>
+
+
+                <link:usedOn>
+                    link:presentationLink
+                </link:usedOn>
+
+
+            </link:roleType>
+
+
+
+
+            <!-- Financial Position Calculation Role -->
+
+            <link:roleType
+
+                id="StatementOfFinancialPositionRole"
+
+                roleURI="http://example.com/bank/role/StatementOfFinancialPosition">
+
+
+                <link:definition>
+                    Statement Of Financial Position
+                </link:definition>
+
+
+                <link:usedOn>
+                    link:calculationLink
+                </link:usedOn>
+
+
+            </link:roleType>
+
+
+
+
+            <!-- Profit Loss Calculation Role -->
+
+            <link:roleType
+
+                id="StatementOfProfitOrLossRole"
+
+                roleURI="http://example.com/bank/role/StatementOfProfitOrLoss">
+
+
+                <link:definition>
+                    Statement Of Profit Or Loss
+                </link:definition>
+
+
+                <link:usedOn>
+                    link:calculationLink
+                </link:usedOn>
+
+
+            </link:roleType>
+
+
+        </xs:appinfo>
+
+
+    </xs:annotation>
+
+
+</xs:schema>

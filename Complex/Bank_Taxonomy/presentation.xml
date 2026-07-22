@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<link:linkbase
+    xmlns:link="http://www.xbrl.org/2003/linkbase"
+    xmlns:xlink="http://www.w3.org/1999/xlink">
+
+
+    <!-- Role Definition Reference -->
+
+    <link:roleRef
+        roleURI="http://example.com/bank/role/StatementPresentation"
+        xlink:type="simple"
+        xlink:href="bank.xsd#StatementPresentationRole"/>
+
+
+
+    <link:presentationLink
+        xlink:type="extended"
+        xlink:role="http://example.com/bank/role/StatementPresentation">
+
+
+        <!-- ============================================= -->
+        <!-- Locators -->
+        <!-- ============================================= -->
+
+
+        <link:loc
+            xlink:type="locator"
+            xlink:href="bank.xsd#StatementOfFinancialPosition"
+            xlink:label="SFP"/>
+
+
+        <link:loc
+            xlink:type="locator"
+            xlink:href="bank.xsd#Assets"
+            xlink:label="Assets"/>
+
+
+        <link:loc
+            xlink:type="locator"
+            xlink:href="bank.xsd#Cash"
+            xlink:label="Cash"/>
+
+
+        <link:loc
+            xlink:type="locator"
+            xlink:href="bank.xsd#Loans"
+            xlink:label="Loans"/>
+
+
+
+        <link:loc
+            xlink:type="locator"
+            xlink:href="bank.xsd#StatementOfProfitOrLoss"
+            xlink:label="SPL"/>
+
+
+        <link:loc
+            xlink:type="locator"
+            xlink:href="bank.xsd#Revenue"
+            xlink:label="Revenue"/>
+
+
+        <link:loc
+            xlink:type="locator"
+            xlink:href="bank.xsd#Expenses"
+            xlink:label="Expenses"/>
+
+
+        <link:loc
+            xlink:type="locator"
+            xlink:href="bank.xsd#Profit"
+            xlink:label="Profit"/>
+
+
+
+        <!-- ============================================= -->
+        <!-- Presentation Relationships -->
+        <!-- ============================================= -->
+
+
+        <!-- Balance Sheet -->
+
+        <link:presentationArc
+            xlink:type="arc"
+            xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child"
+            xlink:from="SFP"
+            xlink:to="Assets"
+            order="1"/>
+
+
+
+        <link:presentationArc
+            xlink:type="arc"
+            xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child"
+            xlink:from="Assets"
+            xlink:to="Cash"
+            order="1"/>
+
+
+
+        <link:presentationArc
+            xlink:type="arc"
+            xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child"
+            xlink:from="Assets"
+            xlink:to="Loans"
+            order="2"/>
+
+
+
+        <!-- Profit And Loss -->
+
+        <link:presentationArc
+            xlink:type="arc"
+            xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child"
+            xlink:from="SPL"
+            xlink:to="Revenue"
+            order="1"/>
+
+
+
+        <link:presentationArc
+            xlink:type="arc"
+            xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child"
+            xlink:from="SPL"
+            xlink:to="Expenses"
+            order="2"/>
+
+
+
+        <link:presentationArc
+            xlink:type="arc"
+            xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child"
+            xlink:from="SPL"
+            xlink:to="Profit"
+            order="3"/>
+
+
+    </link:presentationLink>
+
+
+</link:linkbase>

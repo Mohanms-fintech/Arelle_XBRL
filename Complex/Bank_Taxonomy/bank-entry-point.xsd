@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema
+
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+
+    xmlns:link="http://www.xbrl.org/2003/linkbase"
+
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+
+    targetNamespace="http://example.com/bank/entry"
+
+    xmlns="http://example.com/bank/entry"
+
+    elementFormDefault="qualified">
+
+
+    <!-- Import Bank Taxonomy -->
+
+    <xs:import
+        namespace="http://example.com/bank"
+        schemaLocation="bank.xsd"/>
+
+
+
+    <xs:annotation>
+
+        <xs:appinfo>
+
+
+            <!-- Label Linkbase -->
+
+            <link:linkbaseRef
+                xlink:type="simple"
+                xlink:href="labels.xml"
+                xlink:role="http://www.xbrl.org/2003/role/labelLinkbaseRef"
+                xlink:arcrole="http://www.w3.org/1999/xlink/properties/linkbase"/>
+
+
+
+            <!-- Presentation Linkbase -->
+
+            <link:linkbaseRef
+                xlink:type="simple"
+                xlink:href="presentation.xml"
+                xlink:role="http://www.xbrl.org/2003/role/presentationLinkbaseRef"
+                xlink:arcrole="http://www.w3.org/1999/xlink/properties/linkbase"/>
+
+
+
+            <!-- Calculation Linkbase -->
+
+            <link:linkbaseRef
+                xlink:type="simple"
+                xlink:href="calculation.xml"
+                xlink:role="http://www.xbrl.org/2003/role/calculationLinkbaseRef"
+                xlink:arcrole="http://www.w3.org/1999/xlink/properties/linkbase"/>
+
+
+        </xs:appinfo>
+
+
+    </xs:annotation>
+
+
+</xs:schema>

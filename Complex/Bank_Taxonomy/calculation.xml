@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<link:linkbase
+    xmlns:link="http://www.xbrl.org/2003/linkbase"
+    xmlns:xlink="http://www.w3.org/1999/xlink">
+
+
+
+    <!-- ============================================= -->
+    <!-- Role References -->
+    <!-- ============================================= -->
+
+
+    <link:roleRef
+        roleURI="http://example.com/bank/role/StatementOfFinancialPosition"
+        xlink:type="simple"
+        xlink:href="bank.xsd#StatementOfFinancialPositionRole"/>
+
+
+    <link:roleRef
+        roleURI="http://example.com/bank/role/StatementOfProfitOrLoss"
+        xlink:type="simple"
+        xlink:href="bank.xsd#StatementOfProfitOrLossRole"/>
+
+
+
+
+    <!-- ============================================= -->
+    <!-- Statement Of Financial Position -->
+    <!-- ============================================= -->
+
+
+    <link:calculationLink
+        xlink:type="extended"
+        xlink:role="http://example.com/bank/role/StatementOfFinancialPosition">
+
+
+
+        <link:loc
+            xlink:type="locator"
+            xlink:href="bank.xsd#Assets"
+            xlink:label="Assets"/>
+
+
+        <link:loc
+            xlink:type="locator"
+            xlink:href="bank.xsd#Cash"
+            xlink:label="Cash"/>
+
+
+        <link:loc
+            xlink:type="locator"
+            xlink:href="bank.xsd#Loans"
+            xlink:label="Loans"/>
+
+
+
+        <link:calculationArc
+            xlink:type="arc"
+            xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item"
+            xlink:from="Assets"
+            xlink:to="Cash"
+            weight="1"
+            order="1"/>
+
+
+
+        <link:calculationArc
+            xlink:type="arc"
+            xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item"
+            xlink:from="Assets"
+            xlink:to="Loans"
+            weight="1"
+            order="2"/>
+
+
+    </link:calculationLink>
+
+
+
+
+    <!-- ============================================= -->
+    <!-- Statement Of Profit Or Loss -->
+    <!-- ============================================= -->
+
+
+    <link:calculationLink
+        xlink:type="extended"
+        xlink:role="http://example.com/bank/role/StatementOfProfitOrLoss">
+
+
+
+        <link:loc
+            xlink:type="locator"
+            xlink:href="bank.xsd#Profit"
+            xlink:label="Profit"/>
+
+
+        <link:loc
+            xlink:type="locator"
+            xlink:href="bank.xsd#Revenue"
+            xlink:label="Revenue"/>
+
+
+        <link:loc
+            xlink:type="locator"
+            xlink:href="bank.xsd#Expenses"
+            xlink:label="Expenses"/>
+
+
+
+        <link:calculationArc
+            xlink:type="arc"
+            xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item"
+            xlink:from="Profit"
+            xlink:to="Revenue"
+            weight="1"
+            order="1"/>
+
+
+
+        <link:calculationArc
+            xlink:type="arc"
+            xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item"
+            xlink:from="Profit"
+            xlink:to="Expenses"
+            weight="-1"
+            order="2"/>
+
+
+    </link:calculationLink>
+
+
+</link:linkbase>

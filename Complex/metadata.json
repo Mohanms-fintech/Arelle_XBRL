@@ -1,0 +1,79 @@
+{
+  "documentInfo": {
+    "documentType": "https://xbrl.org/2021/xbrl-csv",
+    "namespaces": {
+      "bank": "http://example.com/bank",
+      "iso4217": "http://www.xbrl.org/2003/iso4217",
+      "scheme": "http://example.com/entity"
+    },
+    "taxonomy": [
+      "../Complex/Bank_Taxonomy/bank-entry-point.xsd"
+    ]
+  },
+
+  "tableTemplates": {
+    "bankTemplate": {
+      "dimensions": {
+        "entity": "scheme:ABCBank"
+      },
+      "columns": {
+
+        "Cash": {
+          "dimensions": {
+            "concept": "bank:Cash",
+            "period": "2025-12-31T00:00:00",
+            "unit": "iso4217:INR"
+          }
+        },
+
+        "Loans": {
+          "dimensions": {
+            "concept": "bank:Loans",
+            "period": "2025-12-31T00:00:00",
+            "unit": "iso4217:INR"
+          }
+        },
+
+        "Assets": {
+          "dimensions": {
+            "concept": "bank:Assets",
+            "period": "2025-12-31T00:00:00",
+            "unit": "iso4217:INR"
+          }
+        },
+
+        "Revenue": {
+          "dimensions": {
+            "concept": "bank:Revenue",
+            "period": "2025-01-01T00:00:00/2025-12-31T00:00:00",
+            "unit": "iso4217:INR"
+          }
+        },
+
+        "Expenses": {
+          "dimensions": {
+            "concept": "bank:Expenses",
+            "period": "2025-01-01T00:00:00/2025-12-31T00:00:00",
+            "unit": "iso4217:INR"
+          }
+        },
+
+        "Profit": {
+          "dimensions": {
+            "concept": "bank:Profit",
+            "period": "2025-01-01T00:00:00/2025-12-31T00:00:00",
+            "unit": "iso4217:INR"
+          }
+        }
+
+      }
+    }
+  },
+
+  "tables": {
+    "bankReport": {
+      "url": "data.csv",
+      "template": "bankTemplate"
+    }
+  }
+}

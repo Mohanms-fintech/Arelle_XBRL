@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<link:linkbase
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    xmlns:link="http://www.xbrl.org/2003/linkbase">
+
+
+    <link:labelLink
+    xlink:type="extended"
+    xlink:role="http://www.xbrl.org/2003/role/labelLink">
+
+
+        <!-- ================================================= -->
+        <!-- Locators -->
+        <!-- ================================================= -->
+
+
+        <link:loc
+            xlink:type="locator"
+            xlink:href="bank.xsd#StatementOfFinancialPosition"
+            xlink:label="loc_SFP"/>
+
+
+        <link:loc
+            xlink:type="locator"
+            xlink:href="bank.xsd#StatementOfProfitOrLoss"
+            xlink:label="loc_SPL"/>
+
+
+        <link:loc
+            xlink:type="locator"
+            xlink:href="bank.xsd#Assets"
+            xlink:label="loc_Assets"/>
+
+
+        <link:loc
+            xlink:type="locator"
+            xlink:href="bank.xsd#Cash"
+            xlink:label="loc_Cash"/>
+
+
+        <link:loc
+            xlink:type="locator"
+            xlink:href="bank.xsd#Loans"
+            xlink:label="loc_Loans"/>
+
+
+        <link:loc
+            xlink:type="locator"
+            xlink:href="bank.xsd#Revenue"
+            xlink:label="loc_Revenue"/>
+
+
+        <link:loc
+            xlink:type="locator"
+            xlink:href="bank.xsd#Expenses"
+            xlink:label="loc_Expenses"/>
+
+
+        <link:loc
+            xlink:type="locator"
+            xlink:href="bank.xsd#Profit"
+            xlink:label="loc_Profit"/>
+
+
+
+        <!-- ================================================= -->
+        <!-- Labels -->
+        <!-- ================================================= -->
+
+
+        <link:label
+            xlink:type="resource"
+            xlink:label="lab_SFP"
+            xlink:role="http://www.xbrl.org/2003/role/label"
+            xml:lang="en">
+            Statement of Financial Position
+        </link:label>
+
+
+        <link:label
+            xlink:type="resource"
+            xlink:label="lab_SPL"
+            xlink:role="http://www.xbrl.org/2003/role/label"
+            xml:lang="en">
+            Statement of Profit or Loss
+        </link:label>
+
+
+
+        <link:label
+            xlink:type="resource"
+            xlink:label="lab_Assets"
+            xlink:role="http://www.xbrl.org/2003/role/label"
+            xml:lang="en">
+            Assets
+        </link:label>
+
+
+
+        <link:label
+            xlink:type="resource"
+            xlink:label="lab_Cash"
+            xlink:role="http://www.xbrl.org/2003/role/label"
+            xml:lang="en">
+            Cash
+        </link:label>
+
+
+
+        <link:label
+            xlink:type="resource"
+            xlink:label="lab_Loans"
+            xlink:role="http://www.xbrl.org/2003/role/label"
+            xml:lang="en">
+            Loans
+        </link:label>
+
+
+
+        <link:label
+            xlink:type="resource"
+            xlink:label="lab_Revenue"
+            xlink:role="http://www.xbrl.org/2003/role/label"
+            xml:lang="en">
+            Revenue
+        </link:label>
+
+
+
+        <link:label
+            xlink:type="resource"
+            xlink:label="lab_Expenses"
+            xlink:role="http://www.xbrl.org/2003/role/label"
+            xml:lang="en">
+            Expenses
+        </link:label>
+
+
+
+        <link:label
+            xlink:type="resource"
+            xlink:label="lab_Profit"
+            xlink:role="http://www.xbrl.org/2003/role/label"
+            xml:lang="en">
+            Profit
+        </link:label>
+
+
+
+        <!-- ================================================= -->
+        <!-- Concept -> Label Relationships -->
+        <!-- ================================================= -->
+
+
+        <link:labelArc
+            xlink:type="arc"
+            xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label"
+            xlink:from="loc_SFP"
+            xlink:to="lab_SFP"/>
+
+
+        <link:labelArc
+            xlink:type="arc"
+            xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label"
+            xlink:from="loc_SPL"
+            xlink:to="lab_SPL"/>
+
+
+        <link:labelArc
+            xlink:type="arc"
+            xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label"
+            xlink:from="loc_Assets"
+            xlink:to="lab_Assets"/>
+
+
+        <link:labelArc
+            xlink:type="arc"
+            xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label"
+            xlink:from="loc_Cash"
+            xlink:to="lab_Cash"/>
+
+
+        <link:labelArc
+            xlink:type="arc"
+            xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label"
+            xlink:from="loc_Loans"
+            xlink:to="lab_Loans"/>
+
+
+        <link:labelArc
+            xlink:type="arc"
+            xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label"
+            xlink:from="loc_Revenue"
+            xlink:to="lab_Revenue"/>
+
+
+        <link:labelArc
+            xlink:type="arc"
+            xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label"
+            xlink:from="loc_Expenses"
+            xlink:to="lab_Expenses"/>
+
+
+        <link:labelArc
+            xlink:type="arc"
+            xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label"
+            xlink:from="loc_Profit"
+            xlink:to="lab_Profit"/>
+
+
+    </link:labelLink>
+
+
+</link:linkbase>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--extracted from OIM /home/mohan-murali-swamy/Downloads/Arelle_XBRL/Complex/metadata.json-->
+<xbrl
+  xmlns="http://www.xbrl.org/2003/instance"
+  xmlns:bank="http://example.com/bank"
+  xmlns:iso4217="http://www.xbrl.org/2003/iso4217"
+  xmlns:link="http://www.xbrl.org/2003/linkbase"
+  xmlns:scheme="http://example.com/entity"
+  xmlns:xlink="http://www.w3.org/1999/xlink">
+    <link:schemaRef
+      xlink:href="Bank_Taxonomy/bank-entry-point.xsd"
+      xlink:type="simple"/>
+    <context id="c-01">
+        <entity>
+            <identifier scheme="http://example.com/entity">ABCBank</identifier>
+        </entity>
+        <period>
+            <instant>2025-12-30</instant>
+        </period>
+    </context>
+    <unit id="u-01">
+        <measure>iso4217:INR</measure>
+    </unit>
+    <bank:Cash
+      contextRef="c-01"
+      decimals="INF"
+      id="bankReport.r_1.Cash"
+      unitRef="u-01">5000000</bank:Cash>
+    <bank:Loans
+      contextRef="c-01"
+      decimals="INF"
+      id="bankReport.r_1.Loans"
+      unitRef="u-01">40000000</bank:Loans>
+    <bank:Assets
+      contextRef="c-01"
+      decimals="INF"
+      id="bankReport.r_1.Assets"
+      unitRef="u-01">450000</bank:Assets>
+    <context id="c-02">
+        <entity>
+            <identifier scheme="http://example.com/entity">ABCBank</identifier>
+        </entity>
+        <period>
+            <startDate>2025-01-01</startDate>
+            <endDate>2025-12-30</endDate>
+        </period>
+    </context>
+    <bank:Revenue
+      contextRef="c-02"
+      decimals="INF"
+      id="bankReport.r_1.Revenue"
+      unitRef="u-01">20000000</bank:Revenue>
+    <bank:Expenses
+      contextRef="c-02"
+      decimals="INF"
+      id="bankReport.r_1.Expenses"
+      unitRef="u-01">12000000</bank:Expenses>
+    <bank:Profit
+      contextRef="c-02"
+      decimals="INF"
+      id="bankReport.r_1.Profit"
+      unitRef="u-01">8000000</bank:Profit>
+</xbrl>
